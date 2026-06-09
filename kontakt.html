@@ -1,0 +1,220 @@
+<!DOCTYPE html>
+<html lang="de-CH">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Kontakt · TestSanitär – Schreiben Sie uns</title>
+<meta name="description" content="Kontaktieren Sie TestSanitär in Basel: per Formular, E-Mail oder rund um die Uhr telefonisch unter 061 123 45 67. Wir melden uns innert weniger Stunden.">
+<link rel="icon" type="image/svg+xml" href="assets/favicon.svg">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Archivo:wght@500;600;700;800&family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="assets/css/style.css">
+</head>
+<body data-page="kontakt">
+
+<header class="site-header">
+  <div class="container header-inner">
+    <a class="logo" href="index.html" aria-label="TestSanitär – Startseite">
+      <span class="logo-mark"><span data-icon="droplets"></span></span>
+      <span class="logo-text">Test<strong>Sanitär</strong></span>
+    </a>
+    <nav class="main-nav" id="main-nav" aria-label="Hauptnavigation">
+      <a href="index.html" data-nav="home">Home</a>
+      <a href="leistungen.html" data-nav="leistungen">Leistungen</a>
+      <a href="preise.html" data-nav="preise">Preise</a>
+      <a href="offerte.html" data-nav="offerte">Offerte</a>
+      <a href="referenzen.html" data-nav="referenzen">Referenzen</a>
+      <a href="ueber-uns.html" data-nav="ueber">Über uns</a>
+      <a href="kontakt.html" data-nav="kontakt">Kontakt</a>
+      <a class="btn btn--red nav-cta" href="tel:+41611234567"><span data-icon="phone-call"></span>061 123 45 67</a>
+    </nav>
+    <div class="header-actions">
+      <a class="btn btn--red btn--sm header-tel" href="tel:+41611234567"><span data-icon="phone-call"></span><span class="tel-number">061 123 45 67</span></a>
+      <button class="nav-toggle" aria-expanded="false" aria-controls="main-nav"><span data-icon="menu"></span><span>Menü</span></button>
+    </div>
+  </div>
+</header>
+
+<main>
+
+  <section class="page-head has-wave">
+    <div class="container">
+      <span class="eyebrow eyebrow--light eyebrow--center reveal">Kontakt</span>
+      <h1 class="reveal" data-delay="80">Schreiben Sie uns</h1>
+      <p class="reveal" data-delay="160">Kein Notfall? Dann nutzen Sie das Formular – wir melden uns innert weniger Stunden. Bei dringenden Fällen rufen Sie uns rund um die Uhr an.</p>
+    </div>
+    <div class="wave" aria-hidden="true"><svg viewBox="0 0 1440 64" preserveAspectRatio="none"><path fill="currentColor" d="M0,30 C240,58 480,4 720,18 C960,32 1200,56 1440,24 L1440,64 L0,64 Z"/></svg></div>
+  </section>
+
+  <section class="section">
+    <div class="container contact-grid">
+
+      <!-- Formular -->
+      <div class="reveal" data-reveal="left">
+        <form class="form-card" id="contact-form" novalidate>
+          <div class="form-grid">
+            <label class="field">
+              <span>Name *</span>
+              <input type="text" name="name" placeholder="Vor- und Nachname" autocomplete="name">
+            </label>
+            <label class="field">
+              <span>Telefon</span>
+              <input type="tel" name="phone" placeholder="079 123 45 67" autocomplete="tel">
+            </label>
+          </div>
+          <label class="field" style="margin-top:18px">
+            <span>E-Mail *</span>
+            <input type="email" name="email" placeholder="ihre@email.ch" autocomplete="email">
+          </label>
+          <label class="field" style="margin-top:18px">
+            <span>Anliegen *</span>
+            <select name="subject">
+              <option value="" selected disabled>Bitte wählen …</option>
+              <option>Notfall / Rohrbruch</option>
+              <option>Verstopfung &amp; Abfluss</option>
+              <option>Heizung &amp; Boiler</option>
+              <option>Badsanierung</option>
+              <option>Wartungs-Abo</option>
+              <option>Offerte / Beratung</option>
+              <option>Sonstiges</option>
+            </select>
+          </label>
+          <label class="field" style="margin-top:18px">
+            <span>Nachricht *</span>
+            <textarea name="message" rows="5" placeholder="Beschreiben Sie kurz Ihr Anliegen …"></textarea>
+          </label>
+          <div class="form-foot">
+            <p class="form-note">* Pflichtfeld · Wir behandeln Ihre Daten vertraulich.</p>
+            <button class="btn btn--blue btn--lg" type="submit">Anfrage senden<span data-icon="send"></span></button>
+          </div>
+        </form>
+      </div>
+
+      <!-- Infos & Karte -->
+      <div class="reveal" data-reveal="right" data-delay="100">
+        <div class="info-cards">
+          <div class="info-card">
+            <span class="info-card-icon"><span data-icon="map-pin"></span></span>
+            <h3>Adresse</h3>
+            <p>Industriestrasse 12<br>4057 Basel</p>
+          </div>
+          <a class="info-card" href="tel:+41611234567">
+            <span class="info-card-icon"><span data-icon="phone"></span></span>
+            <h3>Telefon · 24/7</h3>
+            <p>061 123 45 67</p>
+          </a>
+          <a class="info-card" href="mailto:notdienst@testsanitaer.ch">
+            <span class="info-card-icon"><span data-icon="mail"></span></span>
+            <h3>E-Mail</h3>
+            <p>notdienst@testsanitaer.ch</p>
+          </a>
+          <div class="info-card">
+            <span class="info-card-icon"><span data-icon="clock"></span></span>
+            <h3>Öffnungszeiten</h3>
+            <p>Büro: Mo–Fr 07:30–17:30<br>Notdienst: 24/7 · 365 Tage</p>
+          </div>
+        </div>
+
+        <div class="map-card">
+          <svg preserveAspectRatio="xMidYMid slice" viewBox="0 0 400 320" aria-hidden="true">
+            <rect width="400" height="320" fill="#e8eff5"/>
+            <path d="M-20 70 C 80 110, 120 60, 200 120 S 340 180, 440 150" stroke="#c9e2f2" stroke-width="26" fill="none" stroke-linecap="round"/>
+            <line x1="0" y1="40" x2="400" y2="58" stroke="#d7e2ec" stroke-width="4"/>
+            <line x1="0" y1="110" x2="400" y2="128" stroke="#d7e2ec" stroke-width="4"/>
+            <line x1="0" y1="180" x2="400" y2="198" stroke="#d7e2ec" stroke-width="4"/>
+            <line x1="0" y1="250" x2="400" y2="268" stroke="#d7e2ec" stroke-width="4"/>
+            <line x1="60" y1="0" x2="50" y2="320" stroke="#d7e2ec" stroke-width="4"/>
+            <line x1="150" y1="0" x2="140" y2="320" stroke="#d7e2ec" stroke-width="4"/>
+            <line x1="240" y1="0" x2="230" y2="320" stroke="#d7e2ec" stroke-width="4"/>
+            <line x1="330" y1="0" x2="320" y2="320" stroke="#d7e2ec" stroke-width="4"/>
+            <rect x="40" y="30" width="46" height="34" rx="5" fill="#dde7f0"/>
+            <rect x="170" y="50" width="46" height="34" rx="5" fill="#dde7f0"/>
+            <rect x="280" y="40" width="46" height="34" rx="5" fill="#dde7f0"/>
+            <rect x="90" y="200" width="46" height="34" rx="5" fill="#dde7f0"/>
+            <rect x="300" y="210" width="46" height="34" rx="5" fill="#dde7f0"/>
+            <rect x="210" y="250" width="46" height="34" rx="5" fill="#dde7f0"/>
+          </svg>
+          <div class="map-pin">
+            <span class="map-pin-label"><span data-icon="droplets"></span>TestSanitär</span>
+          </div>
+          <div class="map-addr">Industriestrasse 12, 4057 Basel</div>
+        </div>
+      </div>
+
+    </div>
+  </section>
+
+  <section class="closing-cta has-wave" id="closing-cta">
+    <div class="wave wave--top" aria-hidden="true"><svg viewBox="0 0 1440 64" preserveAspectRatio="none"><path fill="currentColor" d="M0,30 C240,58 480,4 720,18 C960,32 1200,56 1440,24 L1440,64 L0,64 Z"/></svg></div>
+    <div class="container">
+      <span class="eyebrow eyebrow--light eyebrow--center reveal">Notdienst · rund um die Uhr</span>
+      <h2 class="reveal" data-delay="80">Wasser-Notfall? Rufen Sie uns an.</h2>
+      <p class="reveal" data-delay="160">Ein Anruf genügt – wir sind in 30 Minuten bei Ihnen. Festpreis vorab, keine versteckten Kosten.</p>
+      <div class="reveal" data-delay="240">
+        <a class="closing-cta-tel" href="tel:+41611234567"><span data-icon="phone"></span>061 123 45 67</a>
+      </div>
+    </div>
+  </section>
+
+</main>
+
+<footer class="site-footer" id="site-footer">
+  <div class="container">
+    <div class="footer-grid">
+      <div class="footer-about">
+        <a class="logo logo--light" href="index.html">
+          <span class="logo-mark"><span data-icon="droplets"></span></span>
+          <span class="logo-text">Test<strong>Sanitär</strong></span>
+        </a>
+        <p>Ihr zuverlässiger Sanitär-Partner für die Region Basel – Notdienst, Installation, Sanierung und Wartung aus einer Hand.</p>
+        <div class="footer-social">
+          <a href="#" aria-label="Facebook"><span data-icon="facebook"></span></a>
+          <a href="#" aria-label="Instagram"><span data-icon="instagram"></span></a>
+          <a href="#" aria-label="LinkedIn"><span data-icon="linkedin"></span></a>
+        </div>
+      </div>
+      <div>
+        <h4>Navigation</h4>
+        <ul>
+          <li><a href="index.html">Home</a></li>
+          <li><a href="leistungen.html">Leistungen</a></li>
+          <li><a href="preise.html">Preise</a></li>
+          <li><a href="offerte.html">Offerte</a></li>
+          <li><a href="referenzen.html">Referenzen</a></li>
+          <li><a href="ueber-uns.html">Über uns</a></li>
+          <li><a href="kontakt.html">Kontakt</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>Kontakt</h4>
+        <ul class="footer-contact">
+          <li><span data-icon="map-pin"></span><span>Industriestrasse 12<br>4057 Basel</span></li>
+          <li><span data-icon="phone"></span><a href="tel:+41611234567">061 123 45 67</a></li>
+          <li><span data-icon="mail"></span><a href="mailto:notdienst@testsanitaer.ch">notdienst@testsanitaer.ch</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>Notdienst</h4>
+        <div class="footer-emergency">
+          <div class="footer-emergency-hours"><span data-icon="clock"></span>24/7 · 365 Tage</div>
+          <a class="footer-emergency-tel" href="tel:+41611234567">061 123 45 67</a>
+          <div class="footer-emergency-office">Büro: Mo–Fr 07:30–17:30</div>
+        </div>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <span>© <span id="footer-year">2026</span> TestSanitär GmbH · Region Basel. Alle Rechte vorbehalten.</span>
+      <nav aria-label="Rechtliches">
+        <a href="impressum.html">Impressum</a>
+        <a href="datenschutz.html">Datenschutz</a>
+      </nav>
+    </div>
+  </div>
+</footer>
+
+<a class="sticky-call" href="tel:+41611234567" aria-label="Anrufen – 061 123 45 67"><span data-icon="phone"></span>061 123 45 67</a>
+
+<script src="assets/js/main.js"></script>
+</body>
+</html>
